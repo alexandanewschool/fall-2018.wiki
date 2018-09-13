@@ -5,6 +5,7 @@ Welcome to the Web Fundamentals for Journalists (Fall 2018) Wiki!
 * [Class 3: HTML ](https://docs.google.com/presentation/d/1n1Lltx4sXy317bkatTwIhw_ZDxJRxkdplM45_9jbPh4/edit?usp=sharing)
 
 **Other Resources**
+* **How to upload files on Github (https://blog.github.com/2016-02-18-upload-files-to-your-repositories/) **
 * Code Academy has great tutorials [here](https://www.codecademy.com/learn).
 
 HTML
