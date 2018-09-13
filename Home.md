@@ -1,6 +1,8 @@
 Welcome to the Web Fundamentals for Journalists (Fall 2018) Wiki!
 
 **SLIDES**
+* [Class 2: Github and HTML](https://docs.google.com/presentation/d/1VvELYuDlHUvkyaX_aaNP-o2NfOUaM29NhmxCoxDw8S8/edit?usp=sharing)
+* [Class 3: HTML ](https://docs.google.com/presentation/d/1n1Lltx4sXy317bkatTwIhw_ZDxJRxkdplM45_9jbPh4/edit?usp=sharing)
 
 **Other Resources**
 * Code Academy has great tutorials [here](https://www.codecademy.com/learn).
