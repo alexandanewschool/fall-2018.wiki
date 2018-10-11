@@ -9,7 +9,7 @@ Welcome to the Web Fundamentals for Journalists (Fall 2018) Wiki!
 * [Class 7: CSS Frameworks](https://docs.google.com/presentation/d/1G2t4KO5XtlJ7SsML99ctLYUqfaZQyI5hGq9n-FIDdCc/edit?usp=sharing)
 
 **Other Resources**
-* How to upload files on Github(https://blog.github.com/2016-02-18-upload-files-to-your-repositories/) 
+* [How to upload files on Github](https://blog.github.com/2016-02-18-upload-files-to-your-repositories/) 
 * Code Academy has great tutorials [here](https://www.codecademy.com/learn).
 
 HTML
