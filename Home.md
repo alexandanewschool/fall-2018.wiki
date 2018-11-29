@@ -11,7 +11,8 @@ Welcome to the Web Fundamentals for Journalists (Fall 2018) Wiki!
 * [Class 9: Advanced Javascript](https://docs.google.com/presentation/d/1NcxR1Ngq-jt1evJn3Ic_rUyMB0eRReweNOxIcq9oHjg/edit?usp=sharing)
 * [Class 10: jQuery](https://docs.google.com/presentation/d/1icMXcpYihx-lMt-LSIyR8PJmGQcGMm5Z30YDCj2z_eo/edit?usp=sharing) 
 * [Class 11: Wireframes + Web Design](https://docs.google.com/presentation/d/137vC7v8yXfXak4By52saTBsTeghDpQPzNLEpZ71H_i0/edit?usp=sharing)
-* [Class 12: Charts](https://docs.google.com/presentation/d/1EDXPCYap_S0GrHniqGVbfFb8NHRuzSHEMyjdjvFZRoo/edit?usp=sharing) 
+* [Class 12: Charts](https://docs.google.com/presentation/d/1EDXPCYap_S0GrHniqGVbfFb8NHRuzSHEMyjdjvFZRoo/edit?usp=sharing)
+* [Class 13: Final Projects on Github Pages](https://docs.google.com/presentation/d/1xlUx0GW9KkmCcV1lYggPFEW9nO9YXnYHN7IsUNuEjBA/edit?usp=sharing)  
 
 **Other Resources**
 * [How to upload files on Github](https://blog.github.com/2016-02-18-upload-files-to-your-repositories/) 
